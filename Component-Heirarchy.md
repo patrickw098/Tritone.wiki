@@ -1,4 +1,4 @@
-# React Component Hierarchy with Wireframes
+# Wireframes
 ## Functional Component Hierarchy
 * Root
    * App
