@@ -1,5 +1,3 @@
-# MVP List
-
 Tritone is a discord clone messaging app where you can add friends, create channels, create sub-channels within these channels, invite friends, and of course, send messages.
 
 ## 1. Hosting on Heroku
