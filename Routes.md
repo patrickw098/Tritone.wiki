@@ -15,7 +15,7 @@
 * `POST /api/users` - creates a new user
 
 ### Servers
-* `GET /api/servers` - gets all the servers for a user
+* `GET /api/servers` - gets all the servers for a user (maybe don't need to include)
 * `GET /api/server/:serverId` - gets all the channels/users for a server
 * `POST /api/servers` - creates a new server
 * `DELETE /api/server/:serverId` - deletes specific channel
