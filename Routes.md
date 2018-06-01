@@ -11,18 +11,18 @@
 
 ### Users
 * `GET /api/users` - returns search information for the user
-* `GET /api/user/:userId` - returns friends for the user
+* `GET /api/user/:userId` - returns friends/servers for the user
 * `POST /api/users` - creates a new user
 
 ### Servers
 * `GET /api/servers` - gets all the servers for a user
 * `GET /api/server/:serverId` - gets all the channels/users for a server
-* `POST /api/servers - creates` a new server
+* `POST /api/servers` - creates a new server
 * `DELETE /api/server/:serverId` - deletes specific channel
 
 ### Channels
 * `GET /api/channel/:channelId` - gets all the messages for a channel
-* `POST /api/channels -creates` a new channel
+* `POST /api/channels` -creates a new channel
 * `PATCH /api/channel/:channelId` - edits channel name
 * `DELETE /api/channel/:channelId` - deletes specific channel
 
