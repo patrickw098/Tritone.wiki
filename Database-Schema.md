@@ -60,3 +60,4 @@
 | id             | integer       | not null, primary key     |
 | user_id        | integer       | not null, foreign key     |
 | friend_id      | integer       | not null, foreign key     |
+| accepted       | boolean       | not null, default=false   |
