@@ -41,21 +41,28 @@
 
 
 ## Sample `<HashRouter>`
-* Route: exact `/login`
-
-* Route: exact `/register`
-
-* Route: exact `/app`
-
-* Route: `/channels/` - navbar, sidebar, footer
 
 * Switch:
 
-     * Route: `/channels/:serverId/:channelId`
+     * Route: `/channels/` - navbar, sidebar, footer
 
-     * Route: `/channels/:userId`
+     * Route: `/login`
+
+     * Route: `/register`
+
+     * Route: `/app`
+     
+     * Route: `/` - home page
+
+     * Route: `/errors/` - errors 
 
 * Switch
+
+     * Route: exact `/channels/:serverId/:channelId`
+
+     * Route: exact `/channels/:userId`
+
+
 
 
 
