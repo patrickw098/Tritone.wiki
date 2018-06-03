@@ -5,7 +5,7 @@
 * `/register` - new user page
 * `/app` - loading page
 * `/channels/:serverId/:channelId` - Chat server with server selection, channel selection, and the applicable messages contained in the channel
-* `/user/` - user show page with friends list
+* `/user/:userId` - user show page with friends list
 
 ## Api Endpoints
 
