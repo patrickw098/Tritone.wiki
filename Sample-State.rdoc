@@ -57,7 +57,16 @@
          channel_id: 1,
        }
      }
-   }
+   },
+   ui: {
+     loading: false
+   },
+   session: {
+     id: 1
+   },
+   errors: {
+     sessionErrors: []
+   }   
  }
 
   
