@@ -5,7 +5,7 @@
 * `/register` - new user page
 * `/app` - loading page
 * `/channels/:serverId/:channelId` - Chat server with server selection, channel selection, and the applicable messages contained in the channel
-* `/user/:userId` - user show page with friends list
+* `/channels/:userId` - user show page with friends list
 
 ## Api Endpoints
 
@@ -38,4 +38,24 @@
 ### Server Memembership
 * `POST api/servermembership/` - joins a server
 * `DELETE api/servermembership/` - leaves a server
+
+
+## Sample `<HashRouter>`
+* Route: exact `/login`
+
+* Route: exact `/register`
+
+* Route: exact `/app`
+
+* Route: `/channels/` - navbar, sidebar, footer
+
+* Switch:
+
+     * Route: `/channels/:serverId/:channelId`
+
+     * Route: `/channels/:userId`
+
+* Switch
+
+
 
