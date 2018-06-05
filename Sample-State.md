@@ -8,8 +8,8 @@
          display_name: "Parzival",
          online_status: true,
          avatar_url: "someimageurl.png",
-         friends: [2,3,5],
-         servers: [1]
+         friend_ids: [2,3,5],
+         server_ids: [1]
        },
        2: {
          id: 2,
@@ -17,8 +17,8 @@
          display_name: "Art3mis",
          online_status: false,
          avatar_url: "someimageurl.png",
-         friends: [1,3],
-         servers: [1]
+         friend_ids: [1,3],
+         server_ids: [1]
        }
      },
      servers: {
@@ -27,20 +27,20 @@
          name: "High Five",
          creator_id: 1,
          image_url: "someimageurl.png",
-         users: [1, 2, 3, 6, 7],
-         channels: [1, 2, 3]
+         user_ids: [1, 2, 3, 6, 7],
+         channel_ids: [1, 2, 3]
        }
      },
      channels: {
        1: {
          id: 1,
          name: "general",
-         messages: [1, 2, 5, 7, 9, 23, 68, 90]
+         message_ids: [1, 2, 5, 7, 9, 23, 68, 90]
        },
        2: {
          id: 2,
          name: "riddles discussion",
-         messages: [3, 4, 6, 8, 10, 27, 60, 127, 485, 575]
+         message_ids: [3, 4, 6, 8, 10, 27, 60, 127, 485, 575]
        }
      },
      messages: {
