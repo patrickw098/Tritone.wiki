@@ -1,13 +1,13 @@
 # Wireframes
 ## Functional Component Hierarchy
-* Root
-   * App
+* `Root`
+   * `App`
         * NavBar
         * Left SideBar
         * Right SideBar
         * Main Content 
         * Footer
-## Home Page
+## Home Page (`/`)
 * NavBar 
      * Logo
      * Credentials
@@ -21,14 +21,14 @@
 ## Friends View
 * NavBar
 * Left SideBar
-     * To Friends Button
-     * Select Channel Buttons
-     * Create Channel Button
-     * Friends List
+     * To `Friends` Button
+     * Select `Server` Buttons
+     * Create `Server` Button
+     * `Friends` List
 * Main Content
-     * Friends and Mutual Servers
+     * `Friends` and Mutual Servers
 * Footer 
-    * User Info
+    * `User` Info
     * Logout Button
 
 ![](https://s33.postimg.cc/mnp79lqcf/Friends_View.png)
@@ -36,17 +36,17 @@
 # Channels View
 * NavBar
 * Left SideBar
-    * To Friends Button
-    * Select Channel Buttons
-    * Create Channel Button
-    * Channel Name
-    * Channel Options Dropdown
-    * Subchannels
+    * To `Friends` Button
+    * Select `Server` Buttons
+    * Create `Server` Button
+    * `Server` Name
+    * `Server` Options Dropdown
+    * `Channels`
 * Main Content
-    * Subchannel Messages
+    * `Channels` Messages
     * Send Messages/Gifs Input
 * Right SideBar
-    * Channel Members
+    * `Channel` Members
 * Footer
     * User Info
     * Logout Button
