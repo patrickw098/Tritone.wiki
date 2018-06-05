@@ -2,53 +2,76 @@
 ## Functional Component Hierarchy
 * `Root`
    * `App`
-        * NavBar
-        * Left SideBar
-        * Right SideBar
-        * Main Content 
-        * Footer
+        * `NavBar`
+        * `LeftSideBar`
+        * `RightSideBar`
+        * MainContent 
+        * `Footer`
 ## Home Page (`/`)
-* NavBar 
+* `NavBar` 
      * Logo
      * Credentials
-     * Login Button
-* Main Content
-     * Login Box
+     * Login Button (Redirect to `login`)
+* MainContent
+     * `CreateUserContainer`
+          * Route `/signup`
+     * `SessionFormContainer`
+          * Route `/login`
+     * `LoginForm`
+     * Register Button (Redirect to `signup`)
 
 ![](https://s33.postimg.cc/x992lpz9r/Home_Page.png)
 ![](https://s33.postimg.cc/cdms9zxsf/Login_Page.png)
 
-## Friends View
-* NavBar
-* Left SideBar
+## Friends View `/channels/:userId/...`
+* `NavBar`
+* `LeftSideBar`
+     * `ServerListContainer`
+     * `ServerList`
      * To `Friends` Button
      * Select `Server` Buttons
      * Create `Server` Button
      * `Friends` List
-* Main Content
+          * `FriendsListContainer`
+          * `FriendsList`
+* MainContent
      * `Friends` and Mutual Servers
-* Footer 
+          * `DetailedFriendsListContainer`
+          * `DetailedFriendsList`
+* `Footer` 
     * `User` Info
     * Logout Button
 
 ![](https://s33.postimg.cc/mnp79lqcf/Friends_View.png)
 
-# Channels View
-* NavBar
-* Left SideBar
+# Channels View  `/channels/:serverId/...`
+* `NavBar`
+* `LeftSideBar`
+    * `ServerListContainer`
+    * `ServerList`
     * To `Friends` Button
     * Select `Server` Buttons
     * Create `Server` Button
     * `Server` Name
     * `Server` Options Dropdown
     * `Channels`
-* Main Content
-    * `Channels` Messages
-    * Send Messages/Gifs Input
-* Right SideBar
+          * `ChannelsListContainer`
+          * `ChannelsList`
+* MainContent
+     * `Channels` Messages
+          * `ChannelMessagesContainer`
+          * Route `.../:channelId`
+          * `ChannelMessages`
+          * Route `.../:channelId`
+     * Send Messages/Gifs Input
+          * `MessageInputContainer`
+          * `MessageInput`
+* `RightSideBar`
     * `Channel` Members
-* Footer
-    * User Info
+         * `MemberListContainer`
+         * `MemberList`
+* `Footer`
+    * `User` Info
     * Logout Button
 
 ![](https://s33.postimg.cc/727vpo99b/Channels_View.png)
