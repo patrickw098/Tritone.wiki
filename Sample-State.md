@@ -1,4 +1,4 @@
-
+```js
  {
    entities: {
      users: {
@@ -62,7 +62,9 @@
      loading: false
    },
    session: {
-     id: 1
+     currUser: {
+       id: 1
+     }
    },
    errors: {
      sessionErrors: [],
