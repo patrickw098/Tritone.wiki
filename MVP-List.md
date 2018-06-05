@@ -18,9 +18,13 @@ Tritone is a discord clone messaging app where you can add friends, create chann
 ## 6. Profile Editing
 * Users can edit their profile and set an avatar
 * Users can set a channel avatar
-## 7. Re-skinning the Interface
+## 7.  Production README
+
+
+# BONUS
+## 8. Re-skinning the Interface
 * Users can re-skin the interface with a given set of preset color schemes.
-## 8. Direct Messaging
+## 9. Direct Messaging
 * Users can send direct messages to other users
-## 9. AI Implementation
+## 10. AI Implementation
 * Users can chat with a chat bot
