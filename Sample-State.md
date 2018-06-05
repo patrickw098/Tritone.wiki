@@ -16,7 +16,7 @@
          username: "Art3mis",
          display_name: "Art3mis",
          online_status: false,
-         imageUrl: "someimageurl.png",
+         avatar_url: "someimageurl.png",
          friends: [1,3],
          servers: [1]
        }
