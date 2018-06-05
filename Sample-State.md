@@ -62,9 +62,7 @@
      loading: false
    },
    session: {
-     currUser: {
-       id: 1
-     }
+     id: 1
    },
    errors: {
      sessionErrors: [],
