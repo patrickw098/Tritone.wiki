@@ -8,7 +8,7 @@ Tritone is a discord clone messaging app where you can add friends, create chann
 * Users can create servers
 * Users can create sub-channels within these servers
 * Users can invite their friends to these servers
-## 4. Channel Messaging (BY 6/8/18)
+## 4. Channel Messaging (By 6/8/18)
 * Users can send messages within these channels
 * Users can send gifs within these channels (BONUS)
 ## 5. Direct Messaging (By 6/10/18)
